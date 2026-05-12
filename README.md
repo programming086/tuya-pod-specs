@@ -39,3 +39,8 @@ To see examples of how to use the SDK and Biz Bundles, check out the following d
 
 - **Smart Life App SDK Demo**: [tuya-home-ios-sdk-sample-swift](https://github.com/tuya/tuya-home-ios-sdk-sample-swift) - Swift sample project demonstrating SDK features
 - **Biz Bundle Demo**: [tuya-bizbundle-ios-sdk-sample-objc](https://github.com/tuya/tuya-bizbundle-ios-sdk-sample-objc) - Objective-C sample project demonstrating Biz Bundle implementations
+
+## Added
+
+- TuyaSmartActivator 0.3.4 (deleted from Tuya) - use my fork 
+- TYMbedtls 2.25.2.1 and TuyaSmartQUIC 1.2.0.1 because https://github.com/CocoaPods/Specs.git has original versions
